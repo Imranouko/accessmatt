@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Receipt</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  #qrcode{
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  }</style></head>
+<body id="makepdf" style="text-align:center;" onload="priint()">
+  <h3 style="font-size:30px;"><b id="bussinessnamer" >ACCESSMATT</b><br><i style="font-size:20px;" id="county"></i></h3>
+  <p id="locationdetails">nanyuki at sogra plaza</p>
+  <p>Tell:<i id="number3">0116575820</i> &nbsp; <i id="email1">accematte@gmail.com</i></p>
+  <p><b >cash sale</b></p>
+  <p>PIN: A021367494K</p>
+ <div>date: <i id="time" contenteditable>Wednesday, November 25,2026 2:14PM</i></div>
+ <p contenteditable>recipt no: 099<b id="reciptno"></b></p>
+ <hr>
+ <div style="text-align:left;"><b contenteditable>customername:elvis</b><u id="name" contenteditable></u> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b contenteditable>number:0722***056</b><u id="no" contenteditable></u></div><hr><!--p>YOUR ELECTRICAL BEST ONLINE FRIEND</!p-->
+ <table>
+   <tr style="width: 100%;">
+  <th>id&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+  <th>item&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+  <th>price&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+  <th>qty&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+  <th>total&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+   </tr>
+<tbody id="salelist">
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+<tr id="table1">
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+<td style="text-align:center;" contenteditable></td>
+</tr>
+</tbody>
+ </table><hr>
+ <div style="text-align:left;"><b>TOTAL   &nbsp;&nbsp;&nbsp;:</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="total" contenteditable>19000.00</b><br><b>PAYMENT&nbsp;&nbsp;:</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="payment" contenteditable>19000.00</b></div><hr>
+ <div style="text-align:left;"><code>served by:abdi</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="server" contenteditable></b></div>
+ <hr><p>till no:6297319<b id="till"></b></p><hr>
+  <h3>CONTROL UNIT INFO</h3>
+  <p>CUno:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;KRASRN000607371/1</p>
+  <p>Receipt Signature:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HDHB000014</p>
+  <p>Date/Time:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 11/25/2026, 2:14:58 PM</p>
+  <div id="qrcode"></div>
+ <hr>
+ <p>thank you for shoping/working with us <br>we will be happy to serve you again<br>,thank you.</p>
+ 
+</body>
+  <script>
+    const qrContainer = document.getElementById("qrcode");
+    const text = 'https://etims.kra.go.ke/common/link/etims/receipt/indexEtimsReceiptData?Data=A021367494K00HDHB000014';
+      new QRCode(qrContainer, {
+        text: text,
+        width: 150,
+        height: 150,
+        colorDark: "#000000",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+      });
+
+generateQR();
+  </script>
