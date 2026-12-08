@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+.row {
+  margin-left:-5px;
+  margin-right:-5px;
+}
+  
+.column {
+  float: left;
+  width: 100%;
+  padding: 5px;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+th, td {
+  text-align: left;
+  padding: 16px;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other on screens that are smaller than 600 px */
+@media screen and (max-width: 6000px) {
+  .column {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>Elvis work invoice</h2>
+<div class="row">
+  <div class="column">
+      <h2 style="text-align:center;">materials</h2>
+    <table>
+      <tr><td><th>fittings<th/></td></tr>
+      <tr>
+        <th>items</th>
+        <th>qty</th>
+        <th>prices</th>
+        <th>total</th>
+        <th>status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      </tr>
+      <tr>
+        <td>mdf</td>
+        <td>9</td>
+        <td>3600</td>
+        <td>32400</td>
+        <th><b style="color:green"> 6 paid</b><br><b style="color:red">3 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>granite</td>
+        <td>1</td>
+        <td>8500</td>
+        <td>8500</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>lipin</td>
+        <td>1</td>
+        <td>1000</td>
+        <td>1000</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+       <tr>
+        <td>conta</td>
+        <td>1</td>
+        <td>1200</td>
+        <td>1200</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr> 
+        <tr>
+        <td>srews</td>
+        <td>3</td>
+        <td>450</td>
+        <td>1350</td>
+    <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>handles</td>
+        <td>15</td>
+        <td>300</td>
+        <td>4500</td>
+    <th><b style="color:green"> 15 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>wood</td>
+        <td>18ft</td>
+        <td>120</td>
+        <td>2160</td>
+    <th><b style="color:green"> 18 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>nc clear</td>
+        <td>2</td>
+        <td>1500</td>
+        <td>1000</td>
+    <th><b style="color:green"> 2 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>thinner</td>
+        <td>3</td>
+        <td>350</td>
+        <td>1050</td>
+    <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>  <tr>
+        <td>draw slides</td>
+        <td>5</td>
+        <td>400</td>
+        <td>2000</td>
+    <th><b style="color:green"> 5 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>steel nail</td>
+        <td>1</td>
+        <td>250</td>
+        <td>250</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>wood</td>
+        <td>6</td>
+        <td>250</td>
+        <td>1500</td>
+    <th><b style="color:green"> 0 paid</b><br><b style="color:red">6 unpaid</b></th>
+      </tr>
+              <tr>
+        <th>total</th>
+        <th></th>
+        <th></th>
+        <th>56910</th>
+      </tr>
+      <tr><td><th>ceiling<th/></td></tr>
+        <tr>
+        <td>gypsum boards</td>
+        <td>8</td>
+        <td>900</td>
+        <td>7200</td>
+    <th><b style="color:green"> 8 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>screws</td>
+        <td>1</td>
+        <td>600</td>
+        <td>600</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>filler</td>
+        <td>1</td>
+        <td>1650</td>
+        <td>1650</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+              <tr>
+        <th>total</th>
+        <th></th>
+        <th></th>
+        <th>10450</th>
+      </tr>
+      <tr><td><th>painting<th/></td></tr>
+        <tr>
+        <td>superfast</td>
+        <td>2</td>
+        <td>1300</td>
+        <td>2600</td>
+    <th><b style="color:green"> 2 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>silk</td>
+        <td>1</td>
+        <td>2900</td>
+        <td>2900</td>
+    <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>masking tape</td>
+        <td>2</td>
+        <td>100</td>
+        <td>200</td>
+    <th><b style="color:green"> 2 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+              <tr>
+        <th>total</th>
+        <th></th>
+        <th></th>
+        <th>5700</th>
+      </tr>
+      <tr><td><th>wiring<th/></td></tr>
+        <tr>
+        <td>snakelight</td>
+        <td>10</td>
+        <td>200</td>
+        <td>2000</td>
+    <th><b style="color:green"> 10 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>driver</td>
+        <td>3</td>
+        <td>400</td>
+        <td>1200</td>
+    <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>down lighter</td>
+        <td>3</td>
+        <td>1500</td>
+        <td>4500</td>
+    <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>wire 1.5mm</td>
+        <td>5</td>
+        <td>100</td>
+        <td>500</td>
+    <th><b style="color:green"> 5 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>  <tr>
+        <td>wire 2.5mm</td>
+        <td>10</td>
+        <td>150</td>
+        <td>1500</td>
+    <th><b style="color:green"> 10 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>wire 4mm</td>
+        <td>20</td>
+        <td>280</td>
+        <td>5600</td>
+                <th><b style="color:green"> 20 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>tranking</td>
+        <td>3pcs</td>
+        <td>100</td>
+        <td>300</td>
+                <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>cable clips</td>
+        <td>3</td>
+        <td>100</td>
+        <td>300</td>
+                <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr> 
+        <tr>
+        <td>cooker socket</td>
+        <td>1</td>
+        <td>800</td>
+        <td>800</td>
+                <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>double socket</td>
+        <td>3</td>
+        <td>280</td>
+        <td>840</td>
+                <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>double patrice</td>
+        <td>3</td>
+        <td>80</td>
+        <td>240</td>
+                <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>2g switch</td>
+        <td>3</td>
+        <td>100</td>
+        <td>300</td>
+                <th><b style="color:green"> 3 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+        <tr>
+        <td>conduit</td>
+        <td>4</td>
+        <td>200</td>
+        <td>800</td>
+                <th><b style="color:green"> 0 paid</b><br><b style="color:red">4 unpaid</b></th>
+      </tr>        <tr>
+        <th>total</th>
+        <th></th>
+        <th></th>
+        <th>18880</th>
+                <th><b style="color:green">ksh80,340/=  paid</b><br><b style="color:red">ksh11600/= unpaid</b></th>
+      </tr>
+        <tr>
+        <th>grand total</th>
+        <th></th>
+        <th></th>
+        <th>91940</th>
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+          <h2 style="text-align:center;">non budgeted materials</h2>
+    <table>
+      <tr>
+        <th>items</th>
+        <th>qty</th>
+        <th>prices</th>
+        <th>total</th>
+        <th>status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      </tr>
+      <tr>
+        <td>connies</td>
+        <td>16</td>
+        <td>180</td>
+        <td>2880</td>
+         <th><b style="color:green"> 16 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>malfa</td>
+        <td>9</td>
+        <td>250</td>
+        <td>2250</td>
+                <th><b style="color:green"> 0 paid</b><br><b style="color:red">9 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>rollers</td>
+        <td>4</td>
+        <td>800</td>
+        <td>3200</td>
+                <th><b style="color:green"> 0 paid</b><br><b style="color:red">4 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>adhesive</td>
+        <td>1</td>
+        <td>1300</td>
+        <td>1300</td>
+                <th><b style="color:green"> 0 paid</b><br><b style="color:red">1 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>transport</td>
+        <td>2</td>
+        <td>1000</td>
+        <td>2000</td>
+                <th><b style="color:green"> 2 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>consummer unit</td>
+        <td>1</td>
+        <td>1200</td>
+        <td>1200</td>
+                <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>circuit breakers 16A</td>
+        <td>2</td>
+        <td>250</td>
+        <td>500</td>
+                <th><b style="color:green"> 2 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+      <tr>
+        <td>circuit breaker 32A</td>
+        <td>1</td>
+        <td>420</td>
+        <td>420</td>
+                <th><b style="color:green"> 1 paid</b><br><b style="color:red">0 unpaid</b></th>
+      </tr>
+              <tr>
+        <th>total</th>
+        <th></th>
+        <th></th>
+        <th>13750</th><th><b style="color:green"> ksh5000/= paid</b><br><b style="color:red">ksh8750/= unpaid</b></th>
+      </tr>
+    </table>
+      <h2 style="text-align:center;">labour</h2>
+  <div class="column">
+    <table>
+      <tr>
+        <th>work</th>
+        <th>amount</th>
+        <th>status</th>
+      </tr>
+      <tr>
+        <td>ceiling</td>
+        <td>4000</td>
+        <td><b style="color:green">paid</b></td>
+      </tr>
+      <tr>
+        <td>electricity</td>
+        <td>3000</td>
+        <td><b style="color:green">paid</b></td>
+      </tr>
+      <tr>
+        <td>painting</td>
+        <td>5000</td>
+        <td><b style="color:green">paid</b></td>
+      </tr>
+       <tr>
+        <td>kitchen</td>
+        <td>4000</td>
+        <td><b style="color:red">unpaid</b></td>
+      </tr>
+            <tr>
+        <td>bedroom</td>
+        <td>3000</td>
+        <td><b style="color:red">unpaid</b></td>
+      </tr>
+      <tr>
+        <td>bedroom</td>
+        <td>3000</td>
+        <td><b style="color:red">unpaid</b></td>
+      </tr>
+      <tr>
+        <th>total</th>
+        <th>12000</th>
+        <th><b style="color:green">paid</b></th>
+      </tr>
+      <tr>
+        <th>total</th>
+        <th>10000</th>
+        <th><b style="color:red">unpaid</b></th>
+      </tr>
+    </table>
+  </div>
+  <h2 style="text-align:center;">summary</h2>
+  <div class="column">
+    <table>
+      <tr>
+        <th>work/product</th>
+        <th>amount</th>
+        <th>amount</th>
+      </tr>
+      <tr>
+        <td>budgeted materials</td>
+        <td><b style="color:red">11600/= unpaid</b></td>
+        <td><b style="color:green">80340/= paid</b></td>
+      </tr>
+      <tr>
+        <td>unbudgeted materials</td>
+       <td><b style="color:red">8750/= unpaid</b></td>
+        <td><b style="color:green">5000/= paid</b></td>
+      </tr>
+      <tr>
+        <td>labour</td>
+        <td><b style="color:red">10000/= unpaid</b></td>
+        <td><b style="color:green">12000/= paid</b></td>
+      </tr>
+      <tr>
+        <th>total</th>
+        <td><b style="color:red">30350/= unpaid</b></td>
+        <td><b style="color:green">97340/= paid</b></td>
+      </tr>
+    </table>
+  </div>  </div>
+</div>
+</body>
+</html>
