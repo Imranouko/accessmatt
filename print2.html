@@ -1,0 +1,128 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<body id="makepdf" style="text-align:center;" onload="generateQRCode()">
+<tt>
+  
+  <h3 style="font-size:30px;"><b id="bussinessnamer" >ACESSMATT</b><br><i style="font-size:20px;" id="county"></i></h3>
+  <p id="locationdetails" contenteditable>nanyuki sogra plaza</p>
+  <p>Tell:<i id="number3" contenteditable>0216575820</i> &nbsp; email:<i id="email1" contenteditable>accessmatte@gmail.com</i></p>
+  <p><b>cash sale</b></p>
+ <div>date: <i id="time" contenteditable>11/25/2026 2:14:58PM</i></div>
+ <p>recipt no: <b id="reciptno" contenteditable>089</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>PIN:A013821374T</b></p>
+ <hr>
+ <div style="text-align:left;"><b>customer name:</b><u id="name" contenteditable></u> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>no/pin:</b><u id="no" contenteditable></u></div><hr><p>BETTER APLIANCES BETTER LIFE</p>
+ <table>
+   <tr>
+   <th>PRODUCTS/SERVICES</th>
+  <th>QTY</th>
+   <th>PRICE</th>
+  <th>TOTAL</th>
+   </tr>
+<tbody id="salelist">
+      <tr><td><th>wiring<th/></td></tr>
+        <tr>
+        <td>consumer unit</td>
+        <td>1</td>
+        <td>1200</td>
+        <td>1200</td>
+      </tr>
+      <tr>
+        <td>circuit breaker 32A</td>
+         <td>1</td>
+          <td>600</td>
+           <td>600</td>
+      </tr>
+            <tr>
+        <td>circuit breaker 16A</td>
+         <td>1</td>
+          <td>320</td>
+           <td>320</td>
+      </tr>
+</tbody>
+ </table><hr>
+ <div style="text-align:left;"><b>TOTAL   &nbsp;&nbsp;&nbsp;:</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="total" contenteditable>2120.00</b><br><b>PAYMENT&nbsp;&nbsp;:</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="payment" contenteditable>2120.00</b></div><hr>
+ <div style="text-align:left;"><code>served by:</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b id="server" contenteditable>abdi</b></div>
+ <hr><p>till no:<b id="till">6287319</b></p><hr>
+<h3>CONTROL UNIT INFO</h3>
+<p contenteditable>CU number&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;KRASRN000607371/2</p>
+<p contenteditable>Receipt Signature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HDHB000022</p>
+    <div id="qrcode"></div>
+ <hr>
+ <p>thank you for shoping/working with us <br>we will be happy to serve you again<br>,thank you.</p>
+ 
+</body>
+  <script>
+ function priint() { 
+  document.getElementById("total").innerHTML= localStorage.getItem("totals");
+  document.getElementById("name").innerHTML= localStorage.getItem("name");
+  document.getElementById("no").innerHTML= localStorage.getItem("no");
+  document.getElementById("server").innerHTML= localStorage.getItem("server");
+  document.getElementById("salelist").innerHTML= localStorage.getItem("sale");
+  document.getElementById("bussinessnamer").innerHTML=localStorage.getItem("bussinessnamer");
+document.getElementById("locationdetails").innerHTML=localStorage.getItem("locationdetails");
+document.getElementById("county").innerHTML=localStorage.getItem("county");
+document.getElementById("payment").innerHTML=localStorage.getItem("payment");
+document.getElementById("avetar1").innerHTML=localStorage.getItem("avetar");
+document.getElementById("number3").innerHTML=localStorage.getItem("number1");
+document.getElementById("till").innerHTML=localStorage.getItem("till");
+document.getElementById("email1").innerHTML=localStorage.getItem("email1");
+   window.print();
+ const date = new Date();
+  const seconds = date.getSeconds();
+  const minutes = date.getMinutes();
+  const hour = date.getHours();
+  const day = date.getDay();
+  const daay = date.getDate();
+  const month = date.getMonth()+1;
+  const year = date.getFullYear();
+  const namee = hour+""+minutes+seconds+daay+month+year;
+   let doc = new jsPDF("p", "mm", [300, 300]);
+            let makePDF = document.querySelector("body");
+
+            // fromHTML Method
+            doc.fromHTML(makePDF);
+            doc.save(namee+".pdf");
+ }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <input type="hidden" id="qr-input" value='https://etims.kra.go.ke/common/link/etims/receipt/indexEtimsReceiptData?Data=A021367494K00HDHB000022' />
+
+  </>
+<script>
+const qrInput = document.getElementById("qr-input");
+const generateBtn = document.getElementById("generate-btn");
+const qrContainer = document.getElementById("qrcode");
+
+function generateQRCode() {
+  const text = qrInput.value.trim();
+
+  if (!text) {
+    alert("Please enter some text or a URL.");
+    qrInput.focus();
+    return;
+  }
+
+  // Clear any previously generated QR code
+  qrContainer.innerHTML = "";
+
+  // Render new QR code
+  new QRCode(qrContainer, {
+    text: text,
+    width: 200,
+    height: 200,
+    colorDark: "#000000",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H,
+  });
+
+  downloadBtn.hidden = false;
+}
+
+generateBtn.addEventListener("click", generateQRCode);
+
+qrInput.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    generateQRCode();
+  }
+});
+</script>
